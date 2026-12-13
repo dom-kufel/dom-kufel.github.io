@@ -25,12 +25,12 @@ title:                 Dominik Kufel
 # A short description (~150 chars) of the page used for the meta description tag.
 # Can use markdown, but no more than one paragraph (enforced by `>`)
 description:           >
-  Dominik Kufel — PhD student at Harvard working on AI for quantum many-body physics,
+  Dominik Kufel — Harvard AI Fellow working on AI for quantum many-body physics,
   AI scientists for theoretical physics, neural quantum states, and quantum computing.
   Blog, publications and talks.
 
 # A shorter description for the sidebar.
-tagline:               PhD student in Quantum & AI @ Harvard University
+tagline:               Harvard AI Fellow · Quantum & AI
 
 # A list of keywords for your blog
 keywords:

@@ -22,7 +22,7 @@ Can an AI agent run science end-to-end — form a hypothesis, design the experim
 
 I'm a Harvard AI Fellow. I recently defended my PhD in Harvard Physics with Prof. [Norman Yao](https://www.physics.harvard.edu/people/norman-y-yao), in the inaugural cohort of the [Harvard Quantum Initiative](https://quantum.harvard.edu/) PhD programme.
 
-I build AI systems that discover exotic phases of matter and probe new materials — and use quantum computers and sensors to study them. I've also been part of [Periodic Labs](https://techcrunch.com/2025/09/30/former-openai-and-deepmind-researchers-raise-whopping-300m-seed-to-automate-science/) since its early days, first full-time, then part-time.
+I build AI systems that discover exotic phases of matter and probe new materials — and use quantum computers and sensors to study them. I was previously part of [Periodic Labs](https://techcrunch.com/2025/09/30/former-openai-and-deepmind-researchers-raise-whopping-300m-seed-to-automate-science/) from its early days, first full-time, then part-time. Now I'm working on something new and exciting — more soon.
 
 [Lublin](https://en.wikipedia.org/wiki/Lublin) 🇵🇱 → London 🇬🇧 → Cambridge 🇺🇸. Along the way: MSci Physics and MRes Quantum Technologies at UCL, research at the [London Centre for Nanotechnology](https://www.london-nano.com/), and an MA in Quantum Science at Harvard.
 

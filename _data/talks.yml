@@ -15,6 +15,15 @@
 #   upcoming     true → listed under "Upcoming"
 #   recurring    true → listed under "Recurring"
 
+- institution: UCL
+  host: Department of Physics & Astronomy
+  kind: Talk
+  date: December 2026
+  year: 2026
+  location: London, UK
+  logo: /assets/img/affiliations/ucl.png
+  logo_fit: cover
+
 - institution: National University of Singapore
   kind: Talk
   date: October 2026
